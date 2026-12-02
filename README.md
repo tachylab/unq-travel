@@ -32,18 +32,19 @@ The full class diagram is available in [`docs/uml.svg`](docs/uml.svg) (editable 
 
 ## Running the tests
 
+Requirements: Java 17+ and Maven.
+
 ```bash
 git clone https://github.com/tachylab/unq-travel.git
 cd unq-travel
 mvn test
 ```
 
-*(Adjust if the project uses Gradle or is meant to be run from an IDE.)*
+The project can also be opened directly in IntelliJ IDEA, Eclipse or VS Code as a Maven project.
 
-Unit tests use JUnit and Mockito, with over 95% coverage of the domain code.
+Unit tests use JUnit 5 and Mockito, reaching 95% coverage of the domain code.
 
 ## Authors
 
-Developed as a group project by:
-- Franco Barigelli ([@tachylab](https://github.com/tachylab)): catalog and dynamic attributes, payment methods, catalog search
-- *Teammate Name* ([@username](https://github.com/username))
+Developed by Franco Barigelli ([@tachylab](https://github.com/tachylab)) as part of a three-person team.
+My main contributions: the service catalog with dynamic attributes, payment methods and catalog search.
